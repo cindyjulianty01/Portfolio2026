@@ -3,134 +3,67 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Cindy Julianty — Digital marketing, content creation and creative strategy portfolio.">
-<title>Cindy Julianty — Creative Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@500;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<meta name="description" content="Cindy Julianty's creative portfolio — digital marketing, content creation and marketing strategy.">
+<title>Cindy Julianty — Portfolio 2026</title>
 <style>
-:root{--pink:#f28bc8;--pink2:#ffb0dc;--paper:#f5f1e9;--ink:#101010;--muted:#77736d;--line:rgba(20,20,20,.16);--max:1280px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif}
-a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
-.nav{position:sticky;top:0;z-index:20;background:rgba(245,241,233,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.navin{max-width:var(--max);margin:auto;padding:16px 5vw;display:flex;justify-content:space-between;align-items:center}
-.brand{font-weight:700;letter-spacing:-.06em;font-size:19px}.brand span{color:#e56eb4}
-.navlinks{display:flex;gap:25px;font-size:12px;text-transform:uppercase;letter-spacing:.12em}.navlinks a:hover{color:#d94f9e}
-.hero{min-height:calc(100vh - 60px);max-width:var(--max);margin:auto;padding:7vh 5vw 8vh;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:5vw;position:relative;overflow:hidden}
-.kicker,.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:700}
-.kicker{color:#b84c8d;margin-bottom:25px}
-.hero h1{font-family:Oswald,sans-serif;font-size:clamp(76px,12vw,166px);line-height:.83;letter-spacing:-.055em;text-transform:uppercase;margin:0;position:relative;z-index:2}
-.hero h1 .pink{color:var(--pink);display:block}.scribble{font-family:Caveat,cursive;font-size:clamp(42px,6vw,80px);font-weight:500;display:block;line-height:1;letter-spacing:0;text-transform:none;transform:rotate(-5deg);margin:0 0 -2px 8px}
-.hero-copy{max-width:520px;color:#55514c;font-size:15px;line-height:1.8;margin:30px 0 24px}
-.hero-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.pill{display:inline-flex;padding:13px 20px;background:var(--ink);color:white;font-size:11px;letter-spacing:.1em;text-transform:uppercase}.pill:hover{background:#d94f9e}
-.textlink{font-size:12px;border-bottom:1px solid;padding:5px 0}
-.hero-art{position:relative}.hero-art:before{content:"";position:absolute;inset:8% -4% -4% 9%;background:var(--pink);transform:rotate(4deg)}
-.hero-art img{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 25%;filter:grayscale(1);border:10px solid var(--paper);box-shadow:0 20px 60px #0002}
-.hero-stamp{position:absolute;bottom:7%;left:-9%;background:var(--ink);color:var(--pink);padding:15px 20px;font:600 23px Oswald,sans-serif;transform:rotate(-7deg);z-index:2}
-.scrollhint{position:absolute;bottom:25px;left:5vw;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
-.marquee{overflow:hidden;background:var(--pink);padding:13px 0;white-space:nowrap;font:600 22px Oswald,sans-serif;letter-spacing:.08em;text-transform:uppercase}
-.marquee span{display:inline-block;padding-left:30px;animation:slide 28s linear infinite}@keyframes slide{to{transform:translateX(-50%)}}
-section{padding:100px 5vw}.wrap{max-width:var(--max);margin:auto}.section-top{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:45px}
-.eyebrow{color:#c24c91;margin-bottom:14px}.section-title{font:600 clamp(48px,8vw,100px)/.92 Oswald,sans-serif;text-transform:uppercase;letter-spacing:-.045em;margin:0}.section-title .pink{color:var(--pink)}
-.about{background:var(--ink);color:var(--paper)}.about .eyebrow{color:var(--pink)}
-.aboutgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:8vw;align-items:start}
-.aboutcopy{font-size:16px;line-height:1.9;color:#c8c4bd;max-width:650px}.aboutcopy p{margin:0 0 18px}.aboutcopy strong{color:white}
-.statgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.stat{border-top:1px solid #ffffff38;padding-top:15px}.stat b{display:block;font:600 clamp(34px,5vw,58px) Oswald,sans-serif;color:var(--pink)}.stat small{font-size:11px;color:#b7b2aa;line-height:1.5}
-.experience{background:var(--paper)}.timeline{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
-.job{padding:25px 22px 15px 0;border-right:1px solid var(--line);margin-right:22px}.job:last-child{border:0;margin:0}.job .date{font-size:10px;letter-spacing:.12em;color:#b84c8d;text-transform:uppercase}.job h3{font:600 29px Oswald,sans-serif;text-transform:uppercase;margin:12px 0 4px}.job .role{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);min-height:35px}.job p{font-size:12px;line-height:1.8;color:#5d5953}
-.work{background:var(--ink);color:var(--paper)}.work .eyebrow{color:var(--pink)}.workintro{color:#b9b4ad;max-width:600px;line-height:1.8;font-size:14px;margin-top:20px}
-.projectgrid{display:grid;grid-template-columns:1fr 1fr;gap:65px 28px;margin-top:55px}.project{min-width:0}.project:nth-child(even){margin-top:85px}
-.projectimage{position:relative;background:#252525;overflow:hidden}.projectimage img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s;filter:saturate(.92)}.project:hover .projectimage img{transform:scale(1.035)}
-.projectimage:after{content:"VIEW PROJECT ↗";position:absolute;right:14px;bottom:14px;background:var(--pink);color:#111;padding:9px 12px;font-size:9px;letter-spacing:.12em;font-weight:700}
-.projectmeta{display:flex;justify-content:space-between;gap:15px;margin:18px 0 8px;font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--pink)}
-.project h3{font:600 clamp(30px,4vw,49px)/.98 Oswald,sans-serif;text-transform:uppercase;margin:0 0 12px}.project p{font-size:13px;line-height:1.8;color:#b9b4ad;max-width:560px;margin:0}.project a.inline{display:inline-block;margin-top:15px;color:var(--pink);font-size:11px;border-bottom:1px solid #f28bc866;padding-bottom:4px}
-.strategy{background:var(--pink);color:var(--ink)}.strategy .eyebrow{color:#6c2850}.strategy .section-title .pink{color:#fff}
-.strategyintro{max-width:700px;font-size:15px;line-height:1.85;margin:25px 0 40px}
-.strategygrid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.strategycard{background:var(--paper);padding:13px;color:var(--ink)}.strategycard img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}.strategycard h3{font:600 26px Oswald,sans-serif;text-transform:uppercase;margin:17px 8px 5px}.strategycard p{font-size:12px;line-height:1.7;color:#68635d;margin:0 8px 12px}
-.toolstrip{display:flex;flex-wrap:wrap;gap:9px;margin-top:30px}.tool{border:1px solid #1115;padding:9px 13px;font-size:10px;letter-spacing:.1em;text-transform:uppercase}
-.contact{background:var(--paper);padding:110px 5vw 75px}.contactgrid{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end}.contact h2{font:600 clamp(70px,13vw,160px)/.82 Oswald,sans-serif;text-transform:uppercase;letter-spacing:-.05em;margin:0}.contact h2 span{color:#e879b9;display:block}.contactinfo{font-size:13px;line-height:2.3;color:#4d4943}.contactinfo a{border-bottom:1px solid #aaa}.footer{border-top:1px solid var(--line);padding:20px 5vw;display:flex;justify-content:space-between;gap:15px;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-@media(max-width:760px){.navin{padding:14px 5vw}.navlinks{gap:12px;font-size:9px}.hero{grid-template-columns:1fr;padding-top:70px;gap:40px}.hero h1{font-size:clamp(76px,18vw,130px)}.hero-art{max-width:460px;margin:0 auto}.hero-stamp{left:-4%}.scrollhint{display:none}.aboutgrid{grid-template-columns:1fr;gap:45px}.timeline{grid-template-columns:1fr 1fr;gap:15px}.job{border-right:0;border-bottom:1px solid var(--line);padding-bottom:22px;margin:0}.projectgrid{grid-template-columns:1fr;gap:45px}.project:nth-child(even){margin-top:0}.strategygrid{grid-template-columns:1fr}.section-top{display:block}.contactgrid{grid-template-columns:1fr}.contactinfo{margin-top:15px}.footer{flex-direction:column}}
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+*{box-sizing:border-box}
+:root{--pink:#f28bc8;--cream:#f1f0eb;--black:#080808}
+html{scroll-behavior:smooth;scroll-snap-type:y proximity;background:var(--cream)}
+body{margin:0;background:var(--cream);font-family:Arial,Helvetica,sans-serif;color:#111}
+.topbar{height:54px;position:sticky;top:0;z-index:50;background:rgba(241,240,235,.96);backdrop-filter:blur(10px);border-bottom:1px solid #1112;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(16px,5vw,72px)}
+.logo{font-weight:900;letter-spacing:-1px;font-size:15px;text-decoration:none;color:#111}
+.logo span{color:var(--pink)}
+.links{display:flex;gap:clamp(12px,2.5vw,34px)}
+.links a{font-size:10px;letter-spacing:.13em;text-transform:uppercase;text-decoration:none;color:#111}
+.links a:hover{color:#d84f9e}
+main{width:100%;margin:0 auto}
+.slide{width:100%;max-width:1600px;margin:0 auto;scroll-snap-align:start;line-height:0;background:var(--cream)}
+.slide img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+.slide.dark{background:#000}
+.slide.light{background:var(--cream)}
+.footer{background:#080808;color:#f4f1eb;padding:20px 5vw;display:flex;justify-content:space-between;align-items:center;gap:14px;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.footer a{color:var(--pink);text-decoration:none}
+@media(max-width:620px){
+ .topbar{height:48px;padding:0 12px}
+ .logo{font-size:12px}
+ .links{gap:9px}
+ .links a{font-size:8px;letter-spacing:.04em}
+ .footer{font-size:8px;flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;scroll-snap-type:none}}
 </style>
 </head>
 <body>
-<div class="nav"><div class="navin"><a class="brand" href="#">CINDY<span>.</span>JULIANTY</a><div class="navlinks"><a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Selected work</a><a href="#strategy">Strategy</a><a href="#contact">Contact</a></div></div></div>
-
-<header class="hero">
-  <div>
-    <div class="kicker">Digital marketing · Content · Creative strategy</div>
-    <h1><span class="scribble">Cindy Julianty’s</span>Creative<span class="pink">Portfolio</span></h1>
-    <p class="hero-copy">I turn ideas into content, campaigns and digital experiences. A creative thinker with a strategic mindset, interested in the space where storytelling meets measurable growth.</p>
-    <div class="hero-actions"><a class="pill" href="#work">Explore my work ↗</a><a class="textlink" href="#contact">Let's connect</a></div>
-  </div>
-  <div class="hero-art"><img src="assets/cover.webp" alt="Cindy Julianty's original portfolio cover artwork"><div class="hero-stamp">CREATIVE / STRATEGIC / CURIOUS</div></div>
-  <div class="scrollhint">Scroll to explore ↓</div>
+<header class="topbar">
+  <a class="logo" href="#top">CINDY<span>.</span>JULIANTY</a>
+  <nav class="links" aria-label="Portfolio navigation">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#content">Content</a>
+    <a href="#strategy">Strategy</a>
+    <a href="#contact">Contact</a>
+  </nav>
 </header>
-<div class="marquee"><span>CREATIVE THINKING ✳ DIGITAL STORYTELLING ✳ STRATEGY WITH PURPOSE ✳ CREATIVE THINKING ✳ DIGITAL STORYTELLING ✳ STRATEGY WITH PURPOSE ✳ </span><span>CREATIVE THINKING ✳ DIGITAL STORYTELLING ✳ STRATEGY WITH PURPOSE ✳ </span></div>
-
-<section class="about" id="about"><div class="wrap">
-  <div class="eyebrow">01 / A little about me</div><div class="aboutgrid">
-    <div><h2 class="section-title">Creative by nature.<br><span class="pink">Strategic by thinking.</span></h2>
-      <div class="aboutcopy" style="margin-top:30px">
-        <p>I'm a digital marketing and content professional with a background in <strong>Visual Communication Design</strong>, specializing in Animation at Bina Nusantara University.</p>
-        <p>I enjoy bringing ideas to life — from social media strategy and creative production to campaign planning, audience growth and performance analysis.</p>
-        <p>My experience spans different industries, from e-commerce and baby skincare to architectural lighting and financial technology. I like understanding the challenge first, finding the opportunity, and turning the idea into something people can actually engage with.</p>
-      </div>
-    </div>
-    <div class="statgrid">
-      <div class="stat"><b>50%</b><small>Instagram follower growth for Dharmawan's main account</small></div>
-      <div class="stat"><b>3K → 15K</b><small>TikTok audience growth at Loluna</small></div>
-      <div class="stat"><b>IDR 200M</b><small>Commercial campaign budget experience at Blibli</small></div>
-      <div class="stat"><b>4+</b><small>Brands and accounts across different industries</small></div>
-    </div>
-  </div>
-</div></section>
-
-<section class="experience" id="experience"><div class="wrap">
-  <div class="eyebrow">02 / The journey so far</div><h2 class="section-title">Experience<span class="pink">.</span></h2>
-  <div class="timeline" style="margin-top:45px">
-    <article class="job"><div class="date">Feb 2026 — Present</div><h3>ChartNexus</h3><div class="role">Digital Marketing & Content Creator</div><p>Digital campaigns across social media, email, webinars and LIVE sessions. Content strategy, lead generation, Telegram growth and campaign reporting.</p></article>
-    <article class="job"><div class="date">Feb 2024 — Jul 2026</div><h3>Dharmawan</h3><div class="role">Digital Marketing & Content Creator</div><p>Managed four Instagram accounts, achieved 50% follower growth on the main account and reduced marketing costs by 30–50%.</p></article>
-    <article class="job"><div class="date">Aug 2023 — Feb 2024</div><h3>Loluna</h3><div class="role">Social Media Specialist</div><p>Social media strategy, content production and KOL campaigns. Grew Instagram from 3K to 12K and TikTok from 3K to 15K.</p></article>
-    <article class="job"><div class="date">Feb 2022 — Dec 2022</div><h3>Blibli</h3><div class="role">Digital Content / Social Media Intern</div><p>Led research, scripting, production and editing for Blibli Seller's 11th Anniversary commercial, with a budget of around IDR 200M.</p></article>
-  </div>
-</div></section>
-
-<section class="work" id="work"><div class="wrap">
-  <div class="eyebrow">03 / Selected creative work</div><h2 class="section-title">Ideas made <span class="pink">visible.</span></h2>
-  <p class="workintro">A selection of content, campaigns and creative projects across different brands and platforms. Each project brought a different audience, challenge and way to tell a story.</p>
-  <div class="projectgrid">
-    <article class="project"><a href="https://www.instagram.com/p/DL9Q686OV3l/" target="_blank" rel="noopener"><div class="projectimage"><img src="assets/dh-light-talks.webp" alt="DH Light Talks campaign artwork"></div></a><div class="projectmeta"><span>01 / Dharmawan</span><span>Interview series</span></div><h3>DH Light Talks</h3><p>A showcase of collaboration through interview videos featuring leading interior designers and their approach to lighting design.</p><a class="inline" href="https://www.instagram.com/p/DL9Q686OV3l/" target="_blank" rel="noopener">View Instagram project ↗</a></article>
-    <article class="project"><a href="https://www.instagram.com/p/CwXYAyHPtjx/" target="_blank" rel="noopener"><div class="projectimage"><img src="assets/loluna-baby101.webp" alt="Loluna Baby 101 campaign artwork"></div></a><div class="projectmeta"><span>02 / Loluna</span><span>Launch campaign</span></div><h3>Baby 101</h3><p>A pre-launch campaign for an Indonesian baby skincare startup, inspired by the concept of a K-pop survival show — with babies as the trainees.</p><a class="inline" href="https://www.instagram.com/p/CwXYAyHPtjx/" target="_blank" rel="noopener">View Instagram project ↗</a></article>
-    <article class="project"><a href="https://drive.google.com/file/d/1kle49DmQMKJ-vCXxCs3ZmEZFFeCdJEMz/view?usp=drive_link" target="_blank" rel="noopener"><div class="projectimage"><img src="assets/blibli-anniversary.webp" alt="Blibli Seller 11th Anniversary campaign"></div></a><div class="projectmeta"><span>03 / Blibli</span><span>Commercial production</span></div><h3>Blibli's 11th Anniversary</h3><p>A one-day commercial shoot celebrating Blibli Seller's 11th birthday. My biggest project at the time, with a production budget of around IDR 200 million.</p><a class="inline" href="https://drive.google.com/file/d/1kle49DmQMKJ-vCXxCs3ZmEZFFeCdJEMz/view?usp=drive_link" target="_blank" rel="noopener">Watch campaign video ↗</a></article>
-    <article class="project"><a href="https://www.instagram.com/reel/DGLSF36zFMd/" target="_blank" rel="noopener"><div class="projectimage"><img src="assets/kpop-content.webp" alt="Personal K-pop content examples"></div></a><div class="projectmeta"><span>04 / Personal account</span><span>Organic social</span></div><h3>K-pop Content</h3><p>Personal content experiments using trends, relatable topics and audience insights. Selected posts reached 753K, 121K and 37K views.</p><a class="inline" href="https://www.instagram.com/reel/DGLSF36zFMd/" target="_blank" rel="noopener">View Instagram reel ↗</a></article>
-    <article class="project"><a href="https://drive.google.com/file/d/1a9qcMOoXu2FHQ3nhvhl3oluLs3v9zvYN/view?usp=sharing" target="_blank" rel="noopener"><div class="projectimage"><img src="assets/ai-content.webp" alt="AI-generated video content examples"></div></a><div class="projectmeta"><span>05 / Various projects</span><span>AI-assisted production</span></div><h3>AI-generated Content</h3><p>AI-assisted video concepts for professional and personal projects, combining creative storytelling with generated visuals, avatars and voiceovers.</p><a class="inline" href="https://drive.google.com/file/d/1a9qcMOoXu2FHQ3nhvhl3oluLs3v9zvYN/view?usp=sharing" target="_blank" rel="noopener">View video example ↗</a></article>
-    <article class="project"><a href="#strategy"><div class="projectimage"><img src="assets/content-planning.webp" alt="Content planning and calendar examples"></div></a><div class="projectmeta"><span>06 / Content operations</span><span>Planning & workflow</span></div><h3>Content Planning</h3><p>Content pillars, monthly calendars, platform planning and creative briefs — turning ideas into an organized publishing system.</p><a class="inline" href="#strategy">Explore strategic thinking ↗</a></article>
-  </div>
-</div></section>
-
-<section class="strategy" id="strategy"><div class="wrap">
-  <div class="eyebrow">04 / Marketing strategy & growth</div><h2 class="section-title">How I <span class="pink">think.</span></h2>
-  <p class="strategyintro">What are we trying to achieve? What is getting in the way? And what is the smartest creative way around it? My approach moves from observing the challenge to finding an opportunity, building the idea and turning it into a system.</p>
-  <div class="strategygrid">
-    <article class="strategycard"><img src="assets/chartnexus-context.webp" alt="ChartNexus strategic growth case context"><h3>Finding the opportunity</h3><p>ChartNexus wanted to grow its Bursa Malaysia and SGX Telegram communities without immediately relying on paid ads. The starting point was to make better use of existing content, communities and distribution channels.</p></article>
-    <article class="strategycard"><img src="assets/chartnexus-repurposing.webp" alt="AI short-form video repurposing strategy"><h3>AI short-form repurposing</h3><p>Turn existing webinars and LIVE recordings into multiple short-form assets for Instagram, TikTok, YouTube Shorts and Facebook — extending the value of each long-form recording.</p></article>
-    <article class="strategycard"><img src="assets/chartnexus-partnerships.webp" alt="Cross-channel partnerships strategy"><h3>Cross-channel partnerships</h3><p>Explore co-created content and channel collaborations with established finance communities in Malaysia and Singapore to reach relevant audiences through mutual exposure.</p></article>
-    <article class="strategycard"><img src="assets/chartnexus-seo.webp" alt="SEO-driven article funnel strategy"><h3>SEO-driven article funnel</h3><p>Build evergreen educational content around SGX and Bursa topics, connecting search intent to useful content, contextual calls to action and Telegram communities.</p></article>
-  </div>
-  <div class="toolstrip"><span class="tool">Research</span><span class="tool">Audience insight</span><span class="tool">Creative concept</span><span class="tool">Content distribution</span><span class="tool">Performance analysis</span><span class="tool">AI production tools</span></div>
-</div></section>
-
-<section class="contact" id="contact"><div class="wrap">
-  <div class="eyebrow">05 / The next chapter</div><div class="contactgrid">
-    <h2>Let's work<span>together.</span></h2>
-    <div class="contactinfo">
-      <div>✉ <a href="mailto:cindy.julianty01@gmail.com">cindy.julianty01@gmail.com</a></div>
-      <div>↗ <a href="https://www.linkedin.com/in/cindy-julianty-00053b1a7/" target="_blank" rel="noopener">LinkedIn profile</a></div>
-      <div>◎ <a href="https://www.instagram.com/aesthetic.julianty_/" target="_blank" rel="noopener">@aesthetic.julianty_</a></div>
-      <div>☎ <a href="tel:+6285163657432">+62 851-6365-7432</a></div>
-    </div>
-  </div>
-</div></section>
-<footer class="footer"><span>© 2026 Cindy Julianty</span><span>Creative thinking. Thoughtful execution.</span><a href="#">Back to top ↑</a></footer>
-</body></html>
+<main id="top">
+  <section class="slide light" id="about"><img src="assets/slide-01.webp" alt="Cindy Julianty portfolio cover"></section>
+  <section class="slide light"><img src="assets/slide-02.webp" alt="Education and background"></section>
+  <section class="slide light" id="experience"><img src="assets/slide-03.webp" alt="Professional experience"></section>
+  <section class="slide light"><img src="assets/slide-04.webp" alt="Content planning examples"></section>
+  <section class="slide dark" id="content"><img src="assets/slide-05.webp" alt="Content creation section divider"></section>
+  <section class="slide dark"><img src="assets/slide-06.webp" alt="DH Light Talks project"></section>
+  <section class="slide dark"><img src="assets/slide-07.webp" alt="Loluna Baby 101 campaign"></section>
+  <section class="slide dark"><img src="assets/slide-08.webp" alt="Blibli 11th anniversary campaign"></section>
+  <section class="slide dark"><img src="assets/slide-09.webp" alt="K-pop social content examples"></section>
+  <section class="slide dark"><img src="assets/slide-10.webp" alt="AI-generated content examples"></section>
+  <section class="slide light" id="strategy"><img src="assets/slide-11.webp" alt="Marketing strategy and growth divider"></section>
+  <section class="slide light"><img src="assets/slide-12.webp" alt="How I think about marketing strategy"></section>
+  <section class="slide light"><img src="assets/slide-13.webp" alt="ChartNexus strategic growth case context"></section>
+  <section class="slide light"><img src="assets/slide-14.webp" alt="AI short-form video repurposing strategy"></section>
+  <section class="slide light"><img src="assets/slide-15.webp" alt="Cross-channel partnerships strategy"></section>
+  <section class="slide light"><img src="assets/slide-16.webp" alt="SEO-driven article funnel strategy"></section>
+  <section class="slide light"><img src="assets/slide-17.webp" alt="Strategic approach and process"></section>
+  <section class="slide dark" id="contact"><img src="assets/slide-18.webp" alt="Contact Cindy Julianty"></section>
+</main>
+<footer class="footer"><span>© 2026 Cindy Julianty</span><a href="#top">Back to top ↑</a><span>Creative · Strategic · Curious</span></footer>
+</body>
+</html>
